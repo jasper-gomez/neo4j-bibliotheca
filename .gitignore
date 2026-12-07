@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# environment variables
+.env
+.venv/
+.vscode/
+
+# generated files and folders
+neo4j_data/

@@ -5,10 +5,12 @@
 ```
 neo4j-bibliotheca/
 ├── backend/
-│   ├── controllers/        # contains Python controllers
+│   ├── controllers/        # validates input
+│   ├── cypher/             # database queries
 │   ├── models/             # contains Node.js models
-│   ├── queries/            # Cypher CRUD commands
-│   ├── services/           # peripheral operations
+│   ├── repository/         # runs database queries
+│   ├── routes/             # routing functions 
+│   ├── services/           # business operations and helper functions
 │   ├── tests/              # integration testing scripts
 ├── LICENSE
 ├── README.md
